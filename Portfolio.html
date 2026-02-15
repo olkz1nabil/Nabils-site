@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nabil's Site Shop | Archive</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@900&family=Space+Grotesk:wght@300;700&display=swap');
+
+        :root {
+            --void-red: #ff0000;
+            --white: #ffffff;
+            --bg: #000000;
+        }
+
+        /* --- CORE RESET --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        html, body {
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            background: var(--bg);
+            color: var(--white);
+            font-family: 'Space Grotesk', sans-serif;
+            text-transform: uppercase;
+        }
+
+        #void {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 1;
+            background: radial-gradient(circle at center, #1a0000 0%, #000000 100%);
+        }
+
+        /* --- SCREEN FILLER UI --- */
+        main {
+            position: relative;
+            z-index: 10;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 6vh 6vw;
+        }
+
+        /* Header with Back Button */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        header h1 {
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(2rem, 8vh, 6rem);
+            line-height: 0.8;
+            letter-spacing: -3px;
+            background: linear-gradient(180deg, #fff 30%, #444 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .back-btn {
+            font-family: 'Unbounded', sans-serif;
+            font-size: 0.8rem;
+            color: var(--white);
+            text-decoration: none;
+            border: 1px solid var(--void-red);
+            padding: 15px 30px;
+            transition: 0.3s;
+            background: rgba(255, 0, 0, 0.1);
+            letter-spacing: 2px;
+        }
+
+        .back-btn:hover {
+            background: var(--void-red);
+            box-shadow: 0 0 30px var(--void-red);
+        }
+
+        /* Projects List */
+        .project-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2vh;
+            margin: 4vh 0;
+        }
+
+        .project-link {
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(1.5rem, 6vh, 4rem);
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            transition: 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+            opacity: 0.6;
+        }
+
+        .project-link:hover {
+            opacity: 1;
+            color: var(--void-red);
+            transform: translateX(20px);
+            text-shadow: 0 0 40px rgba(255, 0, 0, 0.4);
+        }
+
+        .project-num {
+            font-size: 1rem;
+            color: var(--void-red);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Bottom CTA */
+        .footer-cta {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 4vh;
+        }
+
+        .cta-box {
+            max-width: 600px;
+        }
+
+        .cta-box h3 {
+            font-family: 'Unbounded', sans-serif;
+            font-size: 1.2rem;
+            color: var(--void-red);
+            margin-bottom: 10px;
+        }
+
+        .cta-box p {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.6);
+            line-height: 1.4;
+        }
+
+        .dm-footer-btn {
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(1rem, 2.5vh, 2rem);
+            text-decoration: none;
+            color: #000;
+            background: #fff;
+            padding: 2.5vh 5vw;
+            transition: 0.3s;
+        }
+
+        .dm-footer-btn:hover {
+            background: var(--void-red);
+            color: #fff;
+            box-shadow: 0 0 50px var(--void-red);
+        }
+
+    </style>
+</head>
+<body>
+
+<canvas id="void"></canvas>
+
+<main>
+    <header>
+        <div>
+            <h1>PAST</h1>
+            <h1 style="color: var(--void-red); -webkit-text-fill-color: var(--void-red);">WORKS</h1>
+        </div>
+        <a href="index.html" class="back-btn">RETURN_HOME</a>
+    </header>
+
+    <div class="project-grid">
+        <a href="https://olkz1nabil.github.io/Zyn-Shop/index.html" target="_blank" class="project-link">
+            <span class="project-num">01 //</span> ZYN SHOP
+        </a>
+
+        <a href="https://olkz1nabil.github.io/Uyn-Shop/index.html" target="_blank" class="project-link">
+            <span class="project-num">02 //</span> UYN SHOP
+        </a>
+
+        <a href="https://olkz1nabil.github.io/Moon_Shop/index.html" target="_blank" class="project-link">
+            <span class="project-num">03 //</span> MOON SHOP
+        </a>
+    </div>
+
+    <div class="footer-cta">
+        <div class="cta-box">
+            <h3>[!] CUSTOM BUILDS ONLY</h3>
+            <p>Every project in this archive is fully custom built. No templates used. High-end UI/UX standards only.</p>
+        </div>
+        
+        <a href="https://discord.com/users/1362722998561275966" target="_blank" class="dm-footer-btn">START COMMISSION ></a>
+    </div>
+</main>
+
+<script>
+    const canvas = document.getElementById('void');
+    const ctx = canvas.getContext('2d');
+    let stars = [];
+    let meteors = [];
+
+    function init() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        stars = [];
+        for (let i = 0; i < 3000; i++) {
+            stars.push({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 1.5,
+                o: Math.random(),
+                b: Math.random() * 0.02
+            });
+        }
+    }
+
+    function draw() {
+        ctx.fillStyle = '#000';
+        ctx.fillRect(0,0, canvas.width, canvas.height);
+        
+        stars.forEach(s => {
+            s.o += s.b;
+            if(s.o > 1 || s.o < 0) s.b *= -1;
+            ctx.fillStyle = `rgba(255,255,255,${s.o})`;
+            ctx.fillRect(s.x, s.y, s.size, s.size);
+        });
+
+        if (Math.random() < 0.07) {
+            meteors.push({x: Math.random()*canvas.width, y: -50, s: Math.random()*20+10});
+        }
+
+        meteors.forEach((m, i) => {
+            ctx.strokeStyle = "rgba(255,0,0,0.8)";
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(m.x, m.y);
+            ctx.lineTo(m.x - 120, m.y + 120);
+            ctx.stroke();
+            m.x += m.s; m.y += m.s;
+            if(m.y > canvas.height + 200) meteors.splice(i, 1);
+        });
+
+        requestAnimationFrame(draw);
+    }
+
+    window.addEventListener('resize', init);
+    init(); draw();
+</script>
+
+</body>
+</html>
